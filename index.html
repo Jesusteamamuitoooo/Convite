@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Convite da Sofia</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Envelope -->
+    <div class="envelope" id="envelope" aria-label="Abrir convite" role="button" tabindex="0">
+      <div class="envelope-front"></div>
+      <div class="flap top"></div>
+      <div class="flap bottom"></div>
+      <div class="flap left"></div>
+      <div class="flap right"></div>
+
+      <!-- Carta (o convite) -->
+      <div class="letter" id="letter">
+        <h1 class="titulo">Convite da Sofia</h1>
+        <p class="contador" id="contador"></p>
+        <p>É com carinho que convidamos você para comemorar com a Sofia este momento especial.</p>
+        <p><strong>Data:</strong> 27 de Setembro de 2025 às 17h</p>
+        <p><strong>Local:</strong> Rua Rio Manso, 1311 – Residencial Vista da Serra – Igarapé – MG</p>
+
+        <div class="acoes">
+          <a class="btn btn-form" target="_blank"
+             href="https://forms.gle/UDdWvyx3ZVDCyhFr6">
+            ✅ Confirmar Presença
+          </a>
+        </div>
+
+        <div class="mapa">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-44.3174%2C-20.0659%2C-44.3074%2C-20.0570&layer=mapnik"
+            title="Mapa de localização da festa"
+            loading="lazy"></iframe>
+        </div>
+
+        <a class="btn btn-maps" target="_blank"
+           href="https://www.google.com/maps/place/Rua+Rio+Manso,+1311,+Igarap%C3%A9+-+MG">
+           📍 Ver no Google Maps
+        </a>
+      </div>
+    </div>
+    <p class="dica">Clique na carta para abrir o convite</p>
+  </div>
+
+  <!-- Música de fundo com autoplay e loop -->
+  <audio id="bgMusic" autoplay loop>
+    <source src="musica.mp3" type="audio/mp3">
+    Seu navegador não suporta áudio.
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
